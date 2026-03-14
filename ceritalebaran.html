@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerita Lebaran - Nadila Ramadani</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <style>
+        /* CSS LANGSUNG DI DALAM FILE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .navbar-custom {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-custom .navbar-brand {
+            color: white;
+            font-weight: bold;
+            font-size: 24px;
+        }
+        
+        .navbar-custom .nav-link {
+            color: white !important;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+        
+        .navbar-custom .nav-link:hover,
+        .navbar-custom .nav-link.active {
+            color: #ffd700 !important;
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 100px 0 50px;
+            margin-top: 76px;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .cerita-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+            transition: 0.3s;
+            background: white;
+        }
+        
+        .cerita-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .cerita-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            min-height: 300px;
+        }
+        
+        .cerita-tanggal {
+            color: #1e3c72;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .cerita-tanggal i {
+            margin-right: 5px;
+            color: #ffd700;
+        }
+        
+        .cerita-card .card-title {
+            color: #1e3c72;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .cerita-card .card-text {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #0f2027, #1e3c72);
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+        
+        .btn-kembali {
+            background: #1e3c72;
+            color: white;
+            border-radius: 50px;
+            padding: 12px 40px;
+            font-weight: 600;
+            transition: 0.3s;
+            border: none;
+        }
+        
+        .btn-kembali:hover {
+            background: #ffd700;
+            color: #1e3c72;
+            transform: scale(1.05);
+        }
+        
+        .quote-box {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 5px solid #ffd700;
+        }
+        
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+            .cerita-card img {
+                min-height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="bi bi-moon-stars-fill me-2"></i>
+            Nadila Ramadan
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="profil.html">Profil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Galeri</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="video.html">Video</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kegiatan.html">Kegiatan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="cerita-lebaran.html">Cerita Lebaran</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kontak.html">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Header -->
+<section class="page-header">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Cerita Lebaran 2024</h1>
+        <p class="lead">Momen indah bersama keluarga di hari yang fitri</p>
+    </div>
+</section>
+
+<!-- Daftar Cerita Lebaran -->
+<section class="py-5">
+    <div class="container">
+        
+        <!-- CERITA 1 -->
+        <div class="cerita-card">
+            <div class="row g-0">
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1584273143981-41c073dfe8f8?w=600" class="img-fluid" alt="Sholat Ied">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body p-4">
+                        <div class="cerita-tanggal">
+                            <i class="bi bi-calendar3"></i> 10 April 2024 - 06:00 WIB
+                        </div>
+                        <h3 class="card-title">🌅 Pagi Hari Raya yang Fitri</h3>
+                        <p class="card-text">Pagi itu, saya bangun lebih awal dari biasanya. Pukul 05.00 saya sudah bangun dan mandi. Suara takbir berkumandang dari masjid-masjid sekitar rumah. Udara pagi terasa segar dan penuh berkah. Saya memakai baju baru berwarna putih yang sudah disiapkan dari malam hari dengan perasaan bahagia.</p>
+                        <p class="card-text">Bersama ayah, ibu, dan adik, kami berjalan kaki menuju masjid untuk melaksanakan shalat Ied. Sepanjang jalan, kami berpapasan dengan tetangga yang juga menuju masjid, saling tersenyum dan mengucapkan "Selamat Idul Fitri, mohon maaf lahir dan batin".</p>
+                        <p class="card-text">Sesampainya di masjid, sudah banyak jamaah yang hadir. Kami shalat Ied berjamaah dengan khusyuk. Khatib menyampaikan khutbah tentang makna Idul Fitri dan pentingnya silaturahmi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CERITA 2 -->
+        <div class="cerita-card">
+            <div class="row g-0">
+                <div class="col-md-5 order-md-2">
+                    <img src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?w=600" class="img-fluid" alt="Bersalaman Keluarga">
+                </div>
+                <div class="col-md-7 order-md-1">
+                    <div class="card-body p-4">
+                        <div class="cerita-tanggal">
+                            <i class="bi bi-calendar3"></i> 10 April 2024 - 09:00 WIB
+                        </div>
+                        <h3 class="card-title">🤝 Momen Silaturahmi Keluarga</h3>
+                        <p class="card-text">Setelah shalat, kami pulang ke rumah dan bergantian bersalaman dengan orang tua. Momen ini selalu membuat saya terharu setiap tahunnya. Air mata ibu menetes saat saya mencium tangannya dan meminta maaf atas segala kesalahan.</p>
+                        <p class="card-text">"Nak, ibu maafkan semua kesalahanmu. Jadilah anak yang sholehah, berbakti kepada orang tua dan berguna bagi nusa dan bangsa," ucap ibu sambil memeluk saya erat. Ayah juga memberikan wejangan dan doa untuk saya.</p>
+                        <p class="card-text">Tak lama kemudian, rumah mulai ramai dikunjungi saudara dan tetangga. Kami saling bermaaf-maafan, bertukar cerita, dan menikmati hidangan khas lebaran seperti ketupat, opor ayam, rendang, dan sambal goreng ati.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CERITA 3 -->
+        <div class="cerita-card">
+            <div class="row g-0">
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600" class="img-fluid" alt="Makan Bersama">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body p-4">
+                        <div class="cerita-tanggal">
+                            <i class="bi bi-calendar3"></i> 10 April 2024 - 13:00 WIB
+                        </div>
+                        <h3 class="card-title">🍽️ Makan Besar Keluarga</h3>
+                        <p class="card-text">Siang harinya, seluruh keluarga besar berkumpul di rumah nenek. Ada sekitar 30 orang yang hadir! Meja panjang dipenuhi dengan berbagai hidangan lebaran. Aroma rendang dan opor memenuhi ruangan.</p>
+                        <p class="card-text">Saya membantu ibu dan tante-tante menyiapkan makanan di dapur. Suara gelak tawa dan obrolan hangat memenuhi ruangan. Momen seperti inilah yang paling saya rindukan setiap tahunnya, berkumpul dengan seluruh keluarga besar.</p>
+                        <p class="card-text">Setelah makan, kami berfoto bersama sebagai kenang-kenangan. Nenek terlihat sangat bahagia karena semua cucunya bisa berkumpul. Kami juga membagikan THR kepada keponakan-keponakan kecil.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CERITA 4 -->
+        <div class="cerita-card">
+            <div class="row g-0">
+                <div class="col-md-5 order-md-2">
+                    <img src="https://images.unsplash.com/photo-1580902561709-6a895d12b96c?w=600" class="img-fluid" alt="Zikir Bersama">
+                </div>
+                <div class="col-md-7 order-md-1">
+                    <div class="card-body p-4">
+                        <div class="cerita-tanggal">
+                            <i class="bi bi-calendar3"></i> 10 April 2024 - 20:00 WIB
+                        </div>
+                        <h3 class="card-title">🌙 Malam Penuh Berkah</h3>
+                        <p class="card-text">Malam harinya, kami berkumpul di ruang keluarga sambil membaca zikir dan doa bersama. Ayah memimpin doa untuk kedua orang tua yang telah tiada dan untuk kebahagiaan keluarga yang masih ada.</p>
+                        <p class="card-text">Saya merenung sejenak, betapa berharganya keluarga. Di tengah kesibukan sehari-hari, momen seperti ini mengingatkan saya untuk selalu bersyukur dan menyayangi mereka selagi masih ada waktu.</p>
+                        <p class="card-text">Sebelum tidur, saya membuka handphone dan membalas satu per satu pesan ucapan lebaran dari teman-teman. Beberapa teman yang sudah lama tidak bertemu juga menyapa, membuat hati semakin hangat dan bahagia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CERITA 5 -->
+        <div class="cerita-card">
+            <div class="row g-0">
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600" class="img-fluid" alt="Silaturahmi">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body p-4">
+                        <div class="cerita-tanggal">
+                            <i class="bi bi-calendar3"></i> 11 April 2024 - 10:00 WIB
+                        </div>
+                        <h3 class="card-title">🏠 Silaturahmi ke Tetangga</h3>
+                        <p class="card-text">Hari kedua lebaran, kami mengunjungi tetangga-tetangga sekitar rumah. Ada yang menyambut dengan hangat, ada pula yang menyuguhkan hidangan khas daerahnya. Kami saling bermaaf-maafan dan bertukar cerita.</p>
+                        <p class="card-text">Yang paling berkesan adalah ketika mengunjungi rumah seorang nenek tua yang tinggal sendiri. Beliau sangat senang dikunjungi dan bercerita tentang masa mudanya. Saya merasa bersyukur bisa berbagi kebahagiaan dengan beliau di hari yang fitri ini.</p>
+                        <p class="card-text">Dari pengalaman ini, saya belajar bahwa silaturahmi tidak hanya tentang bermaaf-maafan, tapi juga tentang berbagi kebahagiaan dan perhatian dengan sesama, terutama kepada mereka yang membutuhkan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- Quote / Pesan -->
+<section class="py-4">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="quote-box text-center">
+                    <i class="bi bi-quote display-1 text-warning"></i>
+                    <h4 class="fw-normal mb-4">"Lebaran bukan hanya tentang baju baru atau makanan enak, tapi tentang kembali fitri, saling memaafkan, dan mempererat tali silaturahmi dengan keluarga dan sesama. Semoga kita semua selalu diberkahi Allah SWT."</h4>
+                    <p class="mt-3 fw-bold text-primary">— Nadila Ramadani —</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Tombol Kembali -->
+<section class="py-4">
+    <div class="container text-center">
+        <a href="index.html" class="btn btn-kembali btn-lg">
+            <i class="bi bi-house-door me-2"></i>Kembali ke Halaman Utama
+        </a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container text-center">
+        <div class="row">
+            <div class="col-12 mb-3">
+                <i class="bi bi-moon-stars-fill fs-1 me-2"></i>
+                <span class="fs-3 fw-bold">Nadila Ramadani</span>
+            </div>
+            <div class="col-12 mb-3">
+                <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-youtube fs-4"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-tiktok fs-4"></i></a>
+            </div>
+            <div class="col-12">
+                <p>&copy; 2024 Ramadan Kareem - Nadila Ramadani. All Rights Reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Simple script untuk smooth scroll
+    document.addEventListener('DOMContentLoaded', function() {
+        // Back to top button functionality
+        const backToTop = document.createElement('button');
+        backToTop.innerHTML = '<i class="bi bi-arrow-up"></i>';
+        backToTop.style.cssText = `
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #1e3c72;
+            color: white;
+            border: none;
+            cursor: pointer;
+            display: none;
+            font-size: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 99;
+        `;
+        
+        document.body.appendChild(backToTop);
+        
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+        
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    });
+</script>
+
+</body>
+</html>

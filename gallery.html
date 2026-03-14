@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Nadila Ramadani</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background: #1e3c72;">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="bi bi-moon-stars-fill me-2"></i>
+            Nadila Ramadan
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="profil.html">Profil</a></li>
+                <li class="nav-item"><a class="nav-link active" href="gallery.html">Galeri</a></li>
+                <li class="nav-item"><a class="nav-link" href="video.html">Video</a></li>
+                <li class="nav-item"><a class="nav-link" href="kegiatan.html">Kegiatan</a></li>
+                <li class="nav-item"><a class="nav-link" href="cerita-lebaran.html">Cerita Lebaran</a></li>
+                <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Header -->
+<section style="background: #1e3c72; color: white; padding: 80px 0 40px;">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">Galeri Ramadan</h1>
+        <p class="lead">Foto-foto selama bulan suci</p>
+    </div>
+</section>
+
+<!-- Filter Buttons -->
+<section class="py-4">
+    <div class="container">
+        <div class="text-center mb-4">
+            <button class="btn btn-outline-primary filter-btn active" onclick="filterGallery('all')">Semua</button>
+            <button class="btn btn-outline-primary filter-btn" onclick="filterGallery('selfie')">Foto Diri</button>
+            <button class="btn btn-outline-primary filter-btn" onclick="filterGallery('sholat')">Sholat</button>
+            <button class="btn btn-outline-primary filter-btn" onclick="filterGallery('keluarga')">Keluarga</button>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Grid -->
+<section class="pb-5">
+    <div class="container">
+        <div class="row g-4" id="galleryContainer">
+            <!-- Foto Diri -->
+            <div class="col-md-4 gallery-item" data-category="selfie">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300/1e3c72/ffffff?text=Foto+Nadila+1" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Selfie Ramadan</h5>
+                        <p class="text-muted">Setelah sahur</p>
+                        <span class="badge bg-primary">Foto Diri</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 gallery-item" data-category="selfie">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300/2a5298/ffffff?text=Foto+Nadila+2" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Persiapan Buka</h5>
+                        <p class="text-muted">Di dapur</p>
+                        <span class="badge bg-primary">Foto Diri</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Foto Sholat -->
+            <div class="col-md-4 gallery-item" data-category="sholat">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300/1e3c72/ffffff?text=Sholat+Tarawih" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Sholat Tarawih</h5>
+                        <p class="text-muted">Di Masjid Raya</p>
+                        <span class="badge bg-success">Sholat</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Foto Keluarga -->
+            <div class="col-md-4 gallery-item" data-category="keluarga">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300/2a5298/ffffff?text=Buka+Bersama" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Buka Bersama</h5>
+                        <p class="text-muted">Bersama keluarga</p>
+                        <span class="badge bg-warning">Keluarga</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 gallery-item" data-category="sholat">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300/1e3c72/ffffff?text=Sholat+Subuh" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Sholat Subuh</h5>
+                        <p class="text-muted">Berjamaah</p>
+                        <span class="badge bg-success">Sholat</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 gallery-item" data-category="keluarga">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300/2a5298/ffffff?text=Sahur+Bersama" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Sahur Bersama</h5>
+                        <p class="text-muted">Keluarga tercinta</p>
+                        <span class="badge bg-warning">Keluarga</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer style="background: #0f2027; color: white; padding: 30px 0;">
+    <div class="container text-center">
+        <p>&copy; 2024 Ramadan Kareem - Nadila Ramadani</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function filterGallery(category) {
+    const items = document.querySelectorAll('.gallery-item');
+    const buttons = document.querySelectorAll('.filter-btn');
+    
+    buttons.forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+    
+    items.forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+            item.style.display = 'block';
+        } else {
+            item.style.display = 'none';
+        }
+    });
+}
+</script>
+</body>
+</html>
